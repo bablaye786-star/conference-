@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscription – Conférence du 02 janvier 2027 | Mon Parcours</title>
+<meta name="description" content="Obstacles et difficultés : quels défis mènent en silence un nombre important d'étudiants universitaires en Mauritanie et comment y mettre fin ? Samedi 02 janvier 2027, 15h, Région Nouakchott. Places limitées.">
+<meta property="og:title" content="Conférence – Samedi 02 janvier 2027, 15h">
+<meta property="og:description" content="Obstacles et difficultés des étudiants universitaires en Mauritanie. Places limitées : inscrivez-vous.">
+<meta property="og:image" content="assets/mon-parcours.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#0E4F4B;--mid:#1B7A70;--accent:#26907F;--light:#D3EBE6;--line:#CDE6E0;--bg:#F4FAF8;--text:#3C6762}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;color:var(--dark);background:var(--bg);
+  background-image:linear-gradient(var(--light) 1px,transparent 1px),linear-gradient(90deg,var(--light) 1px,transparent 1px);background-size:28px 28px}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.lbl{display:flex;align-items:center;justify-content:center;gap:14px;font-weight:800;letter-spacing:.35em;font-size:13px;text-transform:uppercase;margin:0 0 22px;text-align:center}
+.lbl::before,.lbl::after{content:"";width:48px;height:2px;background:currentColor;flex-shrink:0}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:28px 0 56px}
+.hero::before{content:"";position:absolute;left:-10%;top:-120px;width:120%;height:200px;background:var(--dark);transform:rotate(-5deg)}
+.hero::after{content:"";position:absolute;left:-10%;top:72px;width:120%;height:12px;background:var(--accent);transform:rotate(-5deg)}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.orgs{background:#fff;border-radius:22px;padding:10px 22px;box-shadow:0 10px 26px rgba(14,79,75,.18);display:flex;gap:26px;align-items:center}
+.orgs img{height:78px;width:auto}
+.presentent{margin:26px 0 0;font-size:13px}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(44px,9vw,88px);line-height:1.02;margin:4px 0 0;letter-spacing:1px}
+.theme{position:relative;margin-top:34px;background:var(--dark);color:#fff;border-radius:22px;padding:30px 28px 28px;max-width:820px;box-shadow:0 14px 30px rgba(14,79,75,.28)}
+.theme .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#fff;color:var(--dark);border:2px solid var(--dark);border-radius:20px;padding:4px 20px;font-size:12px;font-weight:800;letter-spacing:.25em}
+.theme b{display:block;font-size:clamp(20px,3vw,26px);margin-bottom:6px}
+.theme p{margin:0;font-size:clamp(15px,2.2vw,19px);font-weight:600;line-height:1.45}
+.limited{white-space:nowrap;position:absolute;right:22px;bottom:-15px;background:var(--accent);color:#fff;border-radius:16px;padding:6px 16px;font-size:12px;font-weight:800;letter-spacing:.2em;box-shadow:0 6px 16px rgba(38,144,127,.4)}
+.infos{margin-top:38px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;max-width:820px}
+.info{display:flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;text-align:left;box-shadow:0 6px 18px rgba(14,79,75,.12)}
+.info .ic{width:46px;height:46px;border-radius:12px;background:var(--dark);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.info small{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+.info strong{font-size:17px;line-height:1.2}
+.countdown{margin-top:30px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.countdown .cd-title{font-size:12px;font-weight:800;letter-spacing:.3em;color:var(--accent)}
+.cd-boxes{display:flex;gap:10px}
+.cd-box{width:86px;background:var(--dark);color:#fff;border-radius:16px;padding:12px 6px 10px;display:flex;flex-direction:column;align-items:center;box-shadow:0 10px 22px rgba(14,79,75,.28)}
+.cd-box b{font-size:34px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.cd-box span{margin-top:6px;font-size:11px;font-weight:700;letter-spacing:.14em;color:#9FE0CF;text-transform:uppercase}
+.cd-done{font-size:20px;font-weight:800;color:var(--dark)}
+@media (max-width:420px){.cd-box{width:70px}.cd-box b{font-size:28px}.cd-boxes{gap:7px}}
+.cta{margin-top:30px;display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.08em;padding:15px 34px;border-radius:40px;box-shadow:0 10px 24px rgba(38,144,127,.4)}
+.cta:hover{background:var(--mid)}
+
+/* speakers */
+section{padding:48px 0}
+.speakers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:stretch}
+.sp{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 20px rgba(14,79,75,.14)}
+.sp .ph{position:relative;aspect-ratio:1/1;background:var(--light);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.sp .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.sp .ph svg{width:80%;height:90%}
+.sp .tx{padding:12px 10px 14px;text-align:center;display:flex;flex-direction:column;gap:5px}
+.sp h3{margin:0;font-size:16px;line-height:1.2}
+.sp .role{font-size:12px;font-weight:700;color:var(--accent);line-height:1.3}
+.sp p{margin:0;font-size:12.5px;color:var(--text);line-height:1.45}
+.sp.mod{background:var(--dark);border-color:var(--accent);transform:translateY(-12px);box-shadow:0 18px 36px rgba(14,79,75,.32)}
+.sp.mod h3{color:#fff}.sp.mod .role{color:#9FE0CF}.sp.mod p{color:#D9EEEA}
+.badge{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:10px;font-weight:800;letter-spacing:.14em;padding:4px 10px;border-radius:9px;white-space:nowrap}
+
+/* form */
+.formcard{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:32px;max-width:720px;margin:0 auto;box-shadow:0 14px 34px rgba(14,79,75,.14)}
+.formcard h2{margin:0 0 6px;font-size:26px}
+.formcard .sub{margin:0 0 24px;color:var(--text);font-size:15px;line-height:1.5}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:16px}
+label{font-size:14px;font-weight:700}
+label .req{color:#B3261E}
+label .opt{color:var(--text);font-weight:500}
+input,select,textarea{font:inherit;font-size:16px;color:var(--dark);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(38,144,127,.35);border-color:var(--accent);background:#fff}
+.hint{font-size:12.5px;color:var(--text)}
+.err{font-size:13px;color:#B3261E;font-weight:600;min-height:0}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--text);line-height:1.45;margin:6px 0 20px}
+.consent input{width:22px;height:22px;min-height:0;flex-shrink:0;margin-top:1px;accent-color:var(--accent)}
+button{font:inherit;font-weight:800;font-size:17px;letter-spacing:.04em;color:#fff;background:var(--accent);border:0;border-radius:40px;padding:16px 30px;width:100%;min-height:54px;cursor:pointer;box-shadow:0 10px 24px rgba(38,144,127,.35)}
+button:hover{background:var(--mid)}
+button:disabled{opacity:.6;cursor:wait}
+.status{margin-top:14px;font-size:14px;font-weight:600;text-align:center}
+.status.bad{color:#B3261E}
+.done{display:none;text-align:center;padding:10px 0}
+.done .check{width:72px;height:72px;border-radius:50%;background:var(--accent);margin:0 auto 16px;display:flex;align-items:center;justify-content:center}
+.done h2{margin:0 0 8px}
+.done p{color:var(--text);line-height:1.55;margin:0 0 6px}
+
+/* partners + footer */
+.partners-band{background:var(--dark);color:#fff;position:relative;margin-top:30px;padding:60px 0 50px}
+.partners-band::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px;background:var(--accent)}
+.partners{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:20px 12px}
+.pt{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:13px;font-weight:700}
+.pt .lg{width:88px;height:88px;background:#fff;border-radius:14px;padding:7px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(0,0,0,.25)}
+.pt .lg.dark{background:#000}
+.pt .lg img{width:100%;height:100%;object-fit:contain}
+footer{background:var(--dark);color:#D9EEEA;padding:10px 0 40px;text-align:center;font-size:14px;line-height:1.8}
+footer a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+footer .phones{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:8px 0 18px}
+
+@media (max-width:900px){
+  .speakers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sp.mod{grid-column:1/-1;order:-1;transform:none;flex-direction:row}
+  .sp.mod .ph{width:42%;aspect-ratio:auto;min-height:180px}
+  .sp.mod .tx{flex:1;justify-content:center;text-align:left}
+}
+@media (max-width:640px){
+  .orgs{gap:12px;padding:8px 14px}.orgs img{height:56px}
+  .infos{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr;gap:0}
+  .formcard{padding:24px 18px}
+  .limited{right:50%;transform:translateX(50%)}
+  .sp.mod{flex-direction:column}.sp.mod .ph{width:100%;aspect-ratio:4/3}.sp.mod .tx{text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="orgs">
+      <img src="assets/mon-parcours.jpg" alt="Mon Parcours">
+      <img src="assets/mla.jpg" alt="Mauritanian Leadership Academy">
+      <img src="assets/jeunes-filles-leaders.jpg" alt="Association des jeunes filles leaders de Mauritanie">
+    </div>
+    <div class="lbl presentent">Présentent</div>
+    <h1>CONFÉRENCE</h1>
+    <div class="theme">
+      <span class="tag">THÈME</span>
+      <b>Obstacles et difficultés :</b>
+      <p>Quels défis mènent en silence un nombre important d’étudiants universitaires en Mauritanie et comment y mettre fin ?</p>
+      <span class="limited">PLACES LIMITÉES</span>
+    </div>
+    <div class="infos">
+      <div class="info"><div class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></div><div><small>SAMEDI</small><strong>02 janvier 2027</strong></div></div>
+      <div class="info"><div class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><div><small>HEURE</small><strong>15h00</strong></div></div>
+      <div class="info"><div class="ic"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/></svg></div><div><small>LIEU</small><strong>Région Nouakchott</strong></div></div>
+    </div>
+    <div class="countdown" id="countdown" aria-live="off">
+      <div class="cd-title">LA CONFÉRENCE COMMENCE DANS</div>
+      <div class="cd-boxes" id="cd-boxes">
+        <div class="cd-box"><b id="cd-d">--</b><span>Jours</span></div>
+        <div class="cd-box"><b id="cd-h">--</b><span>Heures</span></div>
+        <div class="cd-box"><b id="cd-m">--</b><span>Minutes</span></div>
+        <div class="cd-box"><b id="cd-s">--</b><span>Secondes</span></div>
+      </div>
+    </div>
+    <a class="cta" href="#inscription">Je m’inscris</a>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap">
+    <h2 class="lbl">Intervenants &amp; modération</h2>
+    <div class="speakers">
+      <article class="sp">
+        <div class="ph"><svg aria-hidden="true" viewBox="6 8 88 96" preserveAspectRatio="xMidYMax meet"><path d="M50 13 C33 13 26 27 27 42 C28 54 32 60 29 66 C20 72 12 86 11 104 L89 104 C88 86 80 72 71 66 C68 60 72 54 73 42 C74 27 67 13 50 13 Z" fill="#0E4F4B"/><ellipse cx="50" cy="41" rx="12.5" ry="15.5" fill="#1B7A70"/><path d="M30 70 C40 78 60 78 70 70" fill="none" stroke="#26907F" stroke-width="2.5" stroke-linecap="round"/></svg></div>
+        <div class="tx"><h3>Amy Djibril Gueye</h3><span class="role">Fondatrice de Lilna Food</span><p>Référente en inclusion socio-économique, experte en logistique humanitaire.</p></div>
+      </article>
+      <article class="sp">
+        <div class="ph"><img src="assets/moussa-abou-bakry-ba.jpg" alt="Moussa Abou Bakry Ba" loading="lazy"></div>
+        <div class="tx"><h3>Moussa Abou Bakry Ba</h3><span class="role">Fondateur &amp; PDG de RIM POULET</span><p>Entrepreneur avicole, engagé pour la souveraineté alimentaire.</p></div>
+      </article>
+      <article class="sp mod">
+        <div class="ph"><img src="assets/awa-seydou-traore.jpg" alt="Awa Seydou Traoré" loading="lazy"><span class="badge">MODÉRATRICE</span></div>
+        <div class="tx"><h3>Awa Seydou Traoré</h3><span class="role">Journaliste, vice-présidente de FSM</span><p>Journaliste primée, engagée pour l’éducation aux médias et le leadership féminin.</p></div>
+      </article>
+      <article class="sp">
+        <div class="ph"><img src="assets/mohamed-sy-mt.jpg" alt="Mohamed Sy MT" loading="lazy"></div>
+        <div class="tx"><h3>Mohamed Sy MT</h3><span class="role">Ancien secrétaire général du SNEM</span><p>Analyste des risques, co-fondateur d’AppSys Inc., président de l’ISD.</p></div>
+      </article>
+      <article class="sp">
+        <div class="ph"><img src="assets/mickey-aly-diallo.jpg" alt="Mickey Aly Diallo" loading="lazy"></div>
+        <div class="tx"><h3>Mickey Aly Diallo</h3><span class="role">Président de YALI Alumni Mauritanie</span><p>Expert en communication et leadership, ex-consultant UNICEF et ONU.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="inscription">
+  <div class="wrap">
+    <div class="formcard">
+      <form id="form" novalidate>
+        <h2>Inscription</h2>
+        <p class="sub">Les places sont limitées : inscrivez-vous pour réserver la vôtre. Les champs marqués <span style="color:#B3261E">*</span> sont obligatoires.</p>
+
+        <div class="field">
+          <label for="nom">Nom et prénom <span class="req">*</span></label>
+          <input id="nom" name="nom" type="text" autocomplete="name" required maxlength="120">
+          <span class="err" id="err-nom"></span>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="telephone">Téléphone (WhatsApp) <span class="req">*</span></label>
+            <input id="telephone" name="telephone" type="tel" inputmode="tel" autocomplete="tel" placeholder="ex. 36 12 34 56" required maxlength="30">
+            <span class="err" id="err-telephone"></span>
+          </div>
+          <div class="field">
+            <label for="email">E-mail <span class="opt">(facultatif)</span></label>
+            <input id="email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+            <span class="err" id="err-email"></span>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label for="universite">Université ou établissement <span class="req">*</span></label>
+            <input id="universite" name="universite" type="text" required maxlength="120">
+            <span class="err" id="err-universite"></span>
+          </div>
+          <div class="field">
+            <label for="filiere">Filière <span class="req">*</span></label>
+            <input id="filiere" name="filiere" type="text" required maxlength="120">
+            <span class="err" id="err-filiere"></span>
+          </div>
+        </div>
+        <div class="field">
+          <label for="niveau">Niveau d’études <span class="req">*</span></label>
+          <select id="niveau" name="niveau" required>
+            <option value="">Choisir…</option>
+            <option>Licence 1</option><option>Licence 2</option><option>Licence 3</option>
+            <option>Master 1</option><option>Master 2</option><option>Doctorat</option>
+            <option>BTS / formation professionnelle</option><option>Autre</option>
+          </select>
+          <span class="err" id="err-niveau"></span>
+        </div>
+        <div class="field">
+          <label for="question">Une question pour les intervenants ? <span class="opt">(facultatif)</span></label>
+          <textarea id="question" name="question" maxlength="1000"></textarea>
+          <span class="hint">Elle pourra être posée pendant le panel.</span>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="site">Site web</label><input id="site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="consent"><input id="consent" type="checkbox" required> <span>J’accepte que mes informations soient utilisées par Mon Parcours uniquement pour l’organisation de cette conférence.</span></label>
+        <span class="err" id="err-consent" style="display:block;margin:-12px 0 14px"></span>
+        <button type="submit" id="submit">Valider mon inscription</button>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="done" id="done" tabindex="-1">
+        <div class="check"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h2>Inscription enregistrée</h2>
+        <p>Merci <strong id="done-name"></strong> ! Votre place est réservée.</p>
+        <p>Rendez-vous le <strong>samedi 02 janvier 2027 à 15h</strong>, Région Nouakchott.</p>
+        <p>Partagez la conférence avec vos camarades.</p>
+        <a class="cta" id="share" href="#" target="_blank" rel="noopener">Partager sur WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="partners-band">
+  <div class="wrap">
+    <h2 class="lbl">Nos partenaires</h2>
+    <div class="partners">
+      <div class="pt"><div class="lg"><img src="assets/p-rim-ora.jpg" alt=""></div>Rim Ora</div>
+      <div class="pt"><div class="lg"><img src="assets/p-ujdg.jpg" alt=""></div>UJDG</div>
+      <div class="pt"><div class="lg"><img src="assets/p-jds.jpg" alt=""></div>J.D.S</div>
+      <div class="pt"><div class="lg"><img src="assets/p-ong-naha.jpg" alt=""></div>ONG Nahã</div>
+      <div class="pt"><div class="lg"><img src="assets/p-main-dans-la-main.jpg" alt=""></div>Main dans la Main</div>
+      <div class="pt"><div class="lg"><img src="assets/p-rim-aura.jpg" alt=""></div>Rim Aura Design</div>
+      <div class="pt"><div class="lg"><img src="assets/p-amva.jpg" alt=""></div>AMVA</div>
+      <div class="pt"><div class="lg"><img src="assets/p-my-english-school.jpg" alt=""></div>My English School</div>
+      <div class="pt"><div class="lg dark"><img src="assets/p-lb-fastelane.jpg" alt=""></div>lb-fastelane</div>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="wrap">
+    Contact
+    <div class="phones">
+      <a href="tel:+22248177311">+222 48 17 73 11</a>
+      <a href="tel:+22246228036">+222 46 22 80 36</a>
+      <a href="tel:+22241068726">+222 41 06 87 26</a>
+    </div>
+    Organisé par Mon Parcours, Mauritanian Leadership Academy et l’Association des jeunes filles leaders de Mauritanie.
+  </div>
+</footer>
+
+<script>
+/* ====== À CONFIGURER : collez ici l'URL de votre script Google (voir LISEZ-MOI.md) ====== */
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzLtQSm5Hq2CpLyx6ocxT0TAmCRy8es8v_sDjl1stQ0X2gfV8IAckaHSfLgCZilnqf-aQ/exec";
+/* ======================================================================================= */
+
+const form = document.getElementById("form");
+const statusEl = document.getElementById("status");
+const btn = document.getElementById("submit");
+const required = ["nom", "telephone", "universite", "filiere", "niveau"];
+
+function setErr(id, msg) {
+  const el = document.getElementById("err-" + id);
+  if (el) el.textContent = msg || "";
+  const input = document.getElementById(id);
+  if (input) input.setAttribute("aria-invalid", msg ? "true" : "false");
+}
+
+function validate() {
+  let ok = true, first = null;
+  for (const id of required) {
+    const v = document.getElementById(id).value.trim();
+    if (!v) { setErr(id, "Ce champ est obligatoire."); ok = false; first = first || id; } else setErr(id, "");
+  }
+  const tel = document.getElementById("telephone").value.replace(/[\s.\-()]/g, "");
+  if (tel && !/^\+?\d{8,15}$/.test(tel)) { setErr("telephone", "Numéro invalide (8 chiffres minimum)."); ok = false; first = first || "telephone"; }
+  const email = document.getElementById("email").value.trim();
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setErr("email", "Adresse e-mail invalide."); ok = false; first = first || "email"; } else if (!email) setErr("email", "");
+  const consent = document.getElementById("consent").checked;
+  document.getElementById("err-consent").textContent = consent ? "" : "Merci de cocher cette case pour continuer.";
+  if (!consent) { ok = false; first = first || "consent"; }
+  if (first) document.getElementById(first).focus();
+  return ok;
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  statusEl.textContent = ""; statusEl.className = "status";
+  if (!validate()) return;
+  if (document.getElementById("site").value) return; // robot
+
+  if (!SCRIPT_URL) {
+    statusEl.textContent = "Le formulaire n’est pas encore relié à la feuille d’inscriptions (SCRIPT_URL vide).";
+    statusEl.className = "status bad";
+    return;
+  }
+
+  const data = new URLSearchParams();
+  for (const id of ["nom", "telephone", "email", "universite", "filiere", "niveau", "question"]) {
+    data.append(id, document.getElementById(id).value.trim());
+  }
+  data.append("source", location.hostname);
+
+  btn.disabled = true; btn.textContent = "Envoi en cours…";
+  try {
+    // Google Apps Script : envoi en "no-cors" (la réponse n'est pas lisible, mais l'inscription est enregistrée)
+    await fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", body: data });
+    try { localStorage.setItem("inscrit-conf-2027", "1"); } catch (_) {}
+    document.getElementById("done-name").textContent = document.getElementById("nom").value.trim().split(" ")[0];
+    const msg = "Je participe à la conférence « Obstacles et difficultés des étudiants universitaires en Mauritanie » le samedi 02 janvier 2027 à 15h, Région Nouakchott. Places limitées, inscris-toi ici : " + location.href.split("#")[0];
+    document.getElementById("share").href = "https://wa.me/?text=" + encodeURIComponent(msg);
+    form.style.display = "none";
+    const done = document.getElementById("done");
+    done.style.display = "block";
+    done.focus();
+  } catch (err) {
+    statusEl.textContent = "L’envoi a échoué. Vérifiez votre connexion et réessayez, ou appelez un des numéros ci-dessous.";
+    statusEl.className = "status bad";
+  } finally {
+    btn.disabled = false; btn.textContent = "Valider mon inscription";
+  }
+});
+
+/* Compte à rebours : samedi 02 janvier 2027 à 15h00, heure de Nouakchott (GMT) */
+const EVENT_START = Date.UTC(2027, 0, 2, 15, 0, 0);
+const EVENT_END = EVENT_START + 4 * 3600 * 1000;
+function pad(n) { return String(n).padStart(2, "0"); }
+function tick() {
+  const now = Date.now();
+  const left = EVENT_START - now;
+  if (left <= 0) {
+    const box = document.getElementById("countdown");
+    box.innerHTML = "";
+    const msg = document.createElement("div");
+    msg.className = "cd-done";
+    msg.textContent = now < EVENT_END ? "C’est maintenant ! La conférence a commencé." : "La conférence a eu lieu. Merci à tous !";
+    box.appendChild(msg);
+    clearInterval(timer);
+    return;
+  }
+  const s = Math.floor(left / 1000);
+  document.getElementById("cd-d").textContent = Math.floor(s / 86400);
+  document.getElementById("cd-h").textContent = pad(Math.floor(s % 86400 / 3600));
+  document.getElementById("cd-m").textContent = pad(Math.floor(s % 3600 / 60));
+  document.getElementById("cd-s").textContent = pad(s % 60);
+}
+const timer = setInterval(tick, 1000);
+tick();
+
+for (const id of [...required, "email"]) {
+  document.getElementById(id).addEventListener("input", () => setErr(id, ""));
+}
+</script>
+</body>
+</html>
